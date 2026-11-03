@@ -1,6 +1,6 @@
 # Webcrawler — Architecture v1
 
-Scope, milestone order, and crawler behavior are decided in [PLAN.md](../PLAN.md). This document only describes component boundaries. The directory tree in section 4 is not the repository layout. Section 27 is not a roadmap.
+Scope, milestone order, and crawler behavior are decided in [PLAN.md](PLAN.md). This document only describes component boundaries. The directory tree in section 4 is not the repository layout. Section 27 is not a roadmap.
 
 ## 1. Purpose
 
@@ -176,7 +176,7 @@ webcrawler/
 └── README.md
 ```
 
-This tree is a sketch of responsibilities from an earlier draft. The repository layout and the order of work are in [PLAN.md](../PLAN.md). Code stays under `backend/`.
+This tree is a sketch of responsibilities from an earlier draft. The repository layout and the order of work are in [PLAN.md](PLAN.md). Code stays under `backend/`.
 
 ---
 
@@ -1030,7 +1030,7 @@ The goal of v1 is a high-quality single-process crawler.
 
 # 27. Implementation order
 
-Milestone order, the CV cutoff, and the frozen work live in [PLAN.md](../PLAN.md). Do not add a second checklist here.
+Milestone order, the CV cutoff, and the frozen work live in [PLAN.md](PLAN.md). Do not add a second checklist here.
 
 ---
 
